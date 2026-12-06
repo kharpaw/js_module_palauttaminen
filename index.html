@@ -7,25 +7,61 @@
 </head>
 <body>
   <style>
-    body { font-family: system-ui, sans-serif; 
-      max-width: 600px; 
-      margin: 60px auto;
-       padding: 0 20px; }
-    a { display: block; 
-      padding: 16px; 
-      margin: 10px 0; 
-      border: 1px solid #ccc;
-        border-radius: 8px; 
-      text-decoration: none; 
-      color: #222; }
-    a:hover { background: #f3f3f3; }
+    body { font-family: system-ui, sans-serif; max-width: 600px; margin: 60px auto; padding: 0 20px; color: #222; }
+    details { margin: 10px 0; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; }
+    summary { padding: 16px; cursor: pointer; font-weight: 600; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "▸"; float: right; transition: transform .2s; }
+    details[open] summary::after { transform: rotate(90deg); }
+    summary:hover { background: #f3f3f3; }
+    ul { list-style: none; margin: 0; padding: 0 16px 12px; }
+    li a { display: block; padding: 10px 12px; margin: 6px 0; border-radius: 6px;
+           text-decoration: none; color: #222; background: #fafafa; border: 1px solid #eee; }
+    li a:hover { background: #f0f0f0; }
   </style>
-  <h1>JavaScript Modules</h1>
-  <ul>
-    <li><a href="Mooduli1/">Mooduli 1</a></li>
-    <li><a href="Mooduli2/">Mooduli 2</a></li>
-    <li><a href="Mooduli3/">Mooduli 3</a></li>
-    <li><a href="Mooduli4/">Mooduli 4</a></li>
-  </ul>
+    <details>
+      <summary>Mooduli 1</summary>
+      <ul>
+        <li><a href="Mooduli1/Tehtävä1/">Tehtävä 1</a></li>
+        <li><a href="Mooduli1/Tehtävä2/">Tehtävä 2</a></li>
+        <li><a href="Mooduli1/Tehtävä3/">Tehtävä 3</a></li>
+        <li><a href="Mooduli1/Tehtävä5/">Tehtävä 5</a></li>
+        <li><a href="Mooduli1/Tehtävä9/">Tehtävä 9</a></li>
+      </ul>
+    </details>
+    <details>
+      <summary>Mooduli 2</summary>
+      <ul>
+        <li><a href="Mooduli2/Tehtävä1/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä2/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä3/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä4/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä5/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä6/">Tehtävä 1</a></li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>Mooduli 3</summary>
+      <ul>
+        <li><a href="Mooduli2/Tehtävä1/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä2/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä3/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä4/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä5/">Tehtävä 1</a></li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>Mooduli 4</summary>
+      <ul>
+        <li><a href="Mooduli2/Tehtävä1/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä2/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä3/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä4/">Tehtävä 1</a></li>
+        <li><a href="Mooduli2/Tehtävä5/">Tehtävä 1</a></li>
+      </ul>
+    </details>
+
 </body>
 </html>
